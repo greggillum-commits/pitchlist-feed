@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-13T02:58:48.589Z",
+  "generatedAt": "2026-12-14T02:30:33.702Z",
   "jobs": [
+    {
+      "id": "d6de00b5ea994196",
+      "title": "Communications Coordinator, Delivery",
+      "company": "Amazon",
+      "location": "Fort Myer, Arlington County",
+      "remote": "onsite",
+      "source": "Adzuna",
+      "datePosted": "2026-12-13T07:44:35Z",
+      "url": "https://www.adzuna.com/details/6002496410?utm_medium=api&utm_source=59a3324b",
+      "salary": "$75,371",
+      "description": "Description Amazon is looking for a Communications Coordinator to join its Stores Communications team supporting Delivery. This role, which can be based in Seattle, WA, or Arlington, VA will drive help proactive storytelling and strategic communications support of Amazon's fast delivery speed programs. You'll work to help bring delivery speed stories to life, both nationally and in communities where we're launching new options for customers. The ideal candidate is a strong writer, highly organi…",
+      "tags": [
+        "communications",
+        "entry-level"
+      ]
+    },
     {
       "id": "986c669d178b45a6",
       "title": "Executive Business Partner & Marketing Coordinator",
@@ -95,39 +111,6 @@
       "tags": [
         "marketing",
         "music"
-      ]
-    },
-    {
-      "id": "0487504a543740fd",
-      "title": "Digital Marketing Coordinator",
-      "company": "American Association For Justice",
-      "location": "Washington, D.C., US",
-      "remote": "onsite",
-      "source": "Adzuna",
-      "datePosted": "2026-12-06T07:04:11Z",
-      "url": "https://www.adzuna.com/details/5992277216?utm_medium=api&utm_source=59a3324b",
-      "salary": "$54,000 – $56,000",
-      "description": "Description The American Association for Justice (AAJ) works to preserve the constitutional right to trial by jury and to make sure people have a fair chance to seek justice when they are injured by the negligence or misconduct of others - even when it means taking on the most powerful corporations. AAJ is seeking a Digital Marketing Coordinator for its Marketing department. The Digital Marketing Coordinator assists with increasing email marketing metrics, web traffic, and member engagement and…",
-      "tags": [
-        "marketing",
-        "digital marketing",
-        "entry-level"
-      ]
-    },
-    {
-      "id": "9146df2a87e2fe8a",
-      "title": "Marketing Coordinator, Fundraising Marketing Strategy",
-      "company": "Stand Together",
-      "location": "Arlington, Arlington County",
-      "remote": "onsite",
-      "source": "Adzuna",
-      "datePosted": "2026-12-06T05:34:57Z",
-      "url": "https://www.adzuna.com/details/5992247112?utm_medium=api&utm_source=59a3324b",
-      "salary": "$65,000 – $85,000",
-      "description": "Stand Together is a philanthropic community that helps America’s boldest changemakers tackle the root causes of our country’s biggest problems, from education to the economy, broken communities, and toxic division, among dozens of other pressing issues . We provide our partners with access to resources including funding, thought leadership, a network of peers, and a playbook for applying proven principles to transform lives and society. The Coordinator of Marketing Strategy, Fundraising will su…",
-      "tags": [
-        "marketing",
-        "entry-level"
       ]
     },
     {
